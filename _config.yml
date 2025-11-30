@@ -14,7 +14,7 @@ footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
 keywords: karthik, karthik balaji, karthik balaji ganesh, karthik-balaji-ganesh, kbganesh, cs, computer science, computer-science, machine learning, ml, machine-learning, blog, cmu, CMU, carnegie mellon, Carnegie Mellon, MSCS, SCS, Databricks, AgentBricks, Agentic Workflows, AI, LLM # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
-icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
+icon: 🚀 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
 url: https://karthikbalajig.github.io # the base hostname & protocol for your site
 baseurl: # the subpath of your site, e.g. /blog/. Leave blank for root

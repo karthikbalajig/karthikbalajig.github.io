@@ -24,7 +24,8 @@ latest_posts:
   limit: 0
 ---
 
-Hi, my name is Karthik and the TLDR is that I love obsessing over anything that stretches my brain and challenges me intellectually. Presently, I'm deeply interested in high-performance low-level systems, extending to optimizations and infrastructure for ML systems. To unwind, I enjoy listening to live music, watching movies and TV shows, and reading; all while allowing Man United and the Indian cricket team to scar my mental health :)
+Hi, my name is Karthik and the TLDR is that I love obsessing over anything that stretches my brain and challenges me intellectually. 
+Presently, I'm deeply interested in high-performance low-level systems, extending to optimizations and infrastructure for ML systems. To unwind, I enjoy listening to live music, watching movies and TV shows, and reading; all while allowing Man United and the Indian cricket team to scar my mental health :)
 
 Longer version: I work as a SWE on the [AI Functions](https://www.databricks.com/blog/introducing-serverless-batch-inference) team at [Databricks](https://www.databricks.com/), focusing on performance, observability and infra for SQL AI Functions and Agentic Workflows.
 
