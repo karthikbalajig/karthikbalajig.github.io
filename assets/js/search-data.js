@@ -10,18 +10,13 @@ ninja.data = [{
       window.location.href = "/";
     },
   },{id: "nav-blog",
-          title: "blog",
+          title: "Blog",
           description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "books-the-godfather",
-          title: 'The Godfather',
-          description: "",
-          section: "Books",handler: () => {
-              window.location.href = "/books/the_godfather/";
-            },},{id: "news-completed-my-mscs-from-cmu-after-3-amazing-semesters",
+        },{id: "news-completed-my-mscs-from-cmu-after-3-amazing-semesters",
           title: 'Completed my MSCS from CMU after 3 amazing semesters!',
           description: "",
           section: "News",},{id: "news-day-1-at-databricks",
