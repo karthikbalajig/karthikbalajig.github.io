@@ -1,19 +1,16 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: SWE at Databricks # Your affiliation/title
 
 profile:
   align: right
   image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+  image_circular: true # crops the image to make it circular
+  more_info:
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
+selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
 announcements:
@@ -22,13 +19,17 @@ announcements:
   limit: 5 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false # keep About page clean
+  scrollable: false
+  limit: 0
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+Hi, my name is Karthik and the TLDR is that I love obsessing over anything that stretches my brain and challenges me intellectually. Presently, I'm deeply interested in high-performance low-level systems, extending to optimizations and infrastructure for ML systems. To unwind, I enjoy listening to live music, watching movies and TV shows, and reading; all while allowing Man United and the Indian cricket team to scar my mental health :)
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+Longer version: I work as a SWE on the [AI Functions](https://www.databricks.com/blog/introducing-serverless-batch-inference) team at [Databricks](https://www.databricks.com/), focusing on performance, observability and infra for SQL AI Functions and Agentic Workflows.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+I graduated from Carnegie Mellon University with an MSCS degree in Fall 2024, primarily focusing on database systems and machine learning systems during a wonderful period there.
+
+Even before that, I completed my undergraduate studies in India. I majored in CS and minored in AI at Indian Institute of Technology (IIT) Hyderabad, graduating as the President of India Gold Medalist (Valedictorian). During this time, I was also engaged in research on computer vision, robustness and interpretability under [Prof. Vineeth N Balasubramanian](https://people.iith.ac.in/vineethnb/), and involved with the programming, competitive programming, and quiz clubs.
+
+And long before that, I completed my high school studies from PSBB KKN in Chennai as All India Rank 1 in the Science stream in the CBSE Class 12 Board Examinations. If you're persistent enough, you can probably dig up deeply unflattering press interviews :|
