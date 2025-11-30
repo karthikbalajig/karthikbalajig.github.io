@@ -32,4 +32,5 @@ I graduated from Carnegie Mellon University with an MSCS degree in Fall 2024, pr
 
 Even before that, I completed my undergraduate studies in India. I majored in CS and minored in AI at Indian Institute of Technology (IIT) Hyderabad, graduating as the President of India Gold Medalist (Valedictorian). During this time, I was also engaged in research on computer vision, robustness and interpretability under [Prof. Vineeth N Balasubramanian](https://people.iith.ac.in/vineethnb/), and involved with the programming, competitive programming, and quiz clubs.
 
-And long before that, I completed my high school studies from PSBB KKN in Chennai as All India Rank 1 in the Science stream in the CBSE Class 12 Board Examinations. If you're persistent enough, you can probably dig up deeply unflattering press interviews :|
+And long before that, I completed my high school studies from PSBB KKN in Chennai as All India Rank 1 in the Science stream in the CBSE Class 12 Board Examinations. If you're persistent enough, you can probably dig up deeply unflattering press interviews :\|
+

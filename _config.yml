@@ -196,6 +196,7 @@ exclude:
   - _pages/books.md
   - _sample_posts/
   - _projects/
+  - _books/
   - purgecss.config.js
   - README.md
   - readme_preview/
