@@ -16,7 +16,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "news-completed-my-mscs-from-cmu-after-3-amazing-semesters",
+        },{id: "post-hello-world",
+        
+          title: "Hello World",
+        
+        description: "A brief reflection on my own life, and anticipation for the coming year.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2025/hello-world/";
+          
+        },
+      },{id: "news-completed-my-mscs-from-cmu-after-3-amazing-semesters",
           title: 'Completed my MSCS from CMU after 3 amazing semesters!',
           description: "",
           section: "News",},{id: "news-day-1-at-databricks",
